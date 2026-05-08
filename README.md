@@ -7,7 +7,7 @@ Stœchiométrie, composition des fumées, température adiabatique, enthalpie et
 ## Installation
 
 ```
-pip install git+https://github.com/duboyfoot/kappa-combustion.git
+pip install kappa-combustion
 ```
 
 Ou en mode développement depuis les sources :
