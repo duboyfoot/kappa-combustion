@@ -91,6 +91,11 @@ print(f"Wobbe = {w/1e6:.2f} MJ/Nm³")            # 47.34 MJ/Nm³
 - **Fuels.csv** : compositions de 25 combustibles industriels (gaz naturel, BFG, COG, propane…)
 - **Comburants.csv** : compositions air sec, air enrichi O2
 
+## Projet associé
+
+Ce package est utilisé par le calculateur thermique **VRTF** (four à tubes radiants verticaux) :
+[github.com/duboyfoot/vrtf](https://github.com/duboyfoot/vrtf)
+
 ## Prérequis
 
 Python ≥ 3.11, aucune dépendance externe.
